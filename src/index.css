@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Matter';
+  src: url('/assets/fonts/matter.woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/assets/fonts/Inter.ttf');
+}
+
+@theme {
+  --font-matter: "Matter", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
